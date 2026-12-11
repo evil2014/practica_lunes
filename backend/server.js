@@ -6,7 +6,7 @@ const app = express();
 app.use(cors());
 
 const PORT = 3000;
-
+// comentario de prueba
 const client = new Client({
   host: process.env.DB_HOST,
   port: process.env.DB_PORT,
