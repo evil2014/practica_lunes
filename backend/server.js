@@ -1,7 +1,7 @@
 const express = require('express');
 const cors = require('cors');
 const { Client } = require('pg');
-
+// comentario
 const app = express();
 app.use(cors());
 
